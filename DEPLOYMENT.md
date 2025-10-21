@@ -263,3 +263,7 @@ Before going live:
 **Your app is ready to deploy! 🚀**
 
 If you need help with any step, feel free to ask!
+
+---
+
+*Created by Archon*

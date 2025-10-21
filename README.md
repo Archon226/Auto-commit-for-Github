@@ -178,6 +178,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Acknowledgments
 
+- Developed by **Archon**
 - Built with [Replit](https://replit.com)
 - UI components from [shadcn/ui](https://ui.shadcn.com)
 - Design inspired by [GitHub Primer](https://primer.style)
@@ -197,4 +198,4 @@ If you encounter any issues or have questions, please [open an issue](https://gi
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by Archon**
